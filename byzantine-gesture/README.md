@@ -80,14 +80,24 @@ lib/webm.mjs            adds duration and seek index to recorded WebM takes
 tests/core.test.mjs     unit tests for the numerical core
 tests/app.test.mjs      checks that the page uses the core (no second copy) and tests its own logic
 tests/webm.test.mjs     tests the WebM repair on a synthetic live-recorded clip
-bench/                  pitch-detector accuracy test and Fig. 4; hand-contour negative control
+bench/                  pitch-detector accuracy test and its figure; hand-contour checks
 docs/architecture.md    module & data-flow description
-docs/figures/           scripts that draw Figs. 1 and 2 of the paper
+docs/figures/           scripts that draw the architecture and hand-scale figures
 samples/                teacher and student sample recordings (consent given, faces blurred)
 start.sh / start.bat    convenience launchers (auto-open browser)
 serve.py / serve.ps1    local servers used by the launchers (serve.ps1: Windows without Python)
 ODIGIES.md              step-by-step guide in Greek for non-technical users
 ```
+
+## Figure, table and section numbers
+
+Comments in the code and the benchmark scripts, and older entries of `CHANGELOG.md`, refer to an earlier
+version of the accompanying article. In the submitted version, the former Fig. 3 (session paused at 6.6 s)
+is Figure 1 and the former Table 4 (scoring bands) is Table 1. The results of the former Tables 5 (two
+students) and 6 (pitch detector against pYIN) are given in the text of Sections 3.2 and 3.1. The former
+Section 3.1 (recorded takes) is now Section 3.2, and the pitch-detector and hand-contour checks are in
+Section 3.1. Figs. 1, 2 and 4 (architecture, hand scale, pitch accuracy) document the repository and are
+not part of the article.
 
 ## Testing
 

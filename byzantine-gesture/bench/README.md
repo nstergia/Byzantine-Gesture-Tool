@@ -1,4 +1,4 @@
-# Pitch-detector benchmark (Section 3.2)
+# Pitch-detector benchmark (Section 3.1)
 
 ```
 node bench/pitch-accuracy.mjs > bench/summary.json   # writes bench/results.csv
@@ -10,7 +10,7 @@ five frames each: a pure sine, a voice-like tone (eight harmonics, amplitude 1/h
 and the same tone with white noise at 20 dB and 10 dB SNR. The random seed is fixed, so every run
 gives the same numbers.
 
-# Hand-contour negative control (Section 3)
+# Hand-contour negative control (Section 3.1)
 
 ```
 node bench/hand-control.mjs > bench/hand-control.json
@@ -23,7 +23,7 @@ The student hand follows the teacher (150 ms late, with tracking noise), follows
 Each window is graded with the current rule and with the rule of versions 1.0.0-1.0.3.
 2,000 windows per condition; the seed is fixed.
 
-# Hand-contour self-agreement (Section 3)
+# Hand-contour self-agreement (Section 3.1)
 
 ```
 node bench/self-agreement.mjs > bench/self-agreement.json
@@ -34,7 +34,7 @@ independently (probabilities 0/0, 0.1/0.1, 0.1/0.35 and 0.3/0.3 for teacher/stud
 landmark noise SD 0.02 degrees; 20 synthetic contours of 120 s. The hand is smoothed either per
 tracked frame (as up to the 1.1.0 development version) or in media time (`emaStep`, current).
 
-# Pitch detector against pYIN on real voices (Section 3.2)
+# Pitch detector against pYIN on real voices (Section 3.1)
 
 ```
 python3 bench/pyin_compare.py samples/teacher.mp4 samples/student_C_s1_take1_audio.webm samples/student_C_s1_take2_audio.webm samples/student_take.mp4 samples/student_B.mp4 samples/student_C.mp4 > bench/pyin-compare.json

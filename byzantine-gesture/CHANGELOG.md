@@ -1,7 +1,7 @@
 # Changelog
 
 ## 1.2.2
-- Release that accompanies the SoftwareX submission; it includes the sample recordings of students B
+- Release that accompanies the submitted article; it includes the sample recordings of students B
   and C and the benchmark data of 1.2.1.
 - `lib/core.mjs`: comments no longer refer to `tests/mirror.test.mjs`, removed in 1.2.0.
 - `README.md`: the test command includes `tests/webm.test.mjs`; tested on Chrome 156–157 and Edge 156.
